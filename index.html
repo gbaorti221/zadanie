@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Moje Hobby</title>
+  
+</head>
+<body>
+
+  <header>
+    <h1>Moje Hobby</h1>
+    <nav>
+      <ul>
+        <li><a href="#hobby">O hobby</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hobby">
+      <h2>O moim hobby</h2>
+      <p>Moim hobby jest fotografia. Uwielbiam robić zdjęcia naturze, architekturze i ludziom.
+         To dla mnie sposób na zatrzymanie ulotnych chwil i rozwijanie kreatywności 📸.</p>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <div class="gallery">
+        <img src="https://picsum.photos/300/200?random=1" alt="Zdjęcie 1">
+        <img src="https://picsum.photos/300/200?random=2" alt="Zdjęcie 2">
+        <img src="https://picsum.photos/300/200?random=3" alt="Zdjęcie 3">
+        <img src="https://picsum.photos/300/200?random=4" alt="Zdjęcie 4">
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Formularz kontaktowy</h2>
+      <form>
+        <label for="name">Imię:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Wiadomość:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Gracjan Baor 5ti2</p> &copy; 2025</p>
+  </footer>
+
+</body>
+</html>
